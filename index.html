@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora | The Future Unfolds</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #000428 0%, #004e92 100%);
+        }
+
+        .phone-3d {
+            transform-style: preserve-3d;
+            transform: perspective(1000px) rotateY(-15deg) rotateX(10deg);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center">
+                        <i data-feather="zap" class="text-indigo-600 w-6 h-6"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">Nexora</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-indigo-600 transition">Features</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-indigo-600 transition">Gallery</a>
+                    <a href="#tech" class="text-gray-700 hover:text-indigo-600 transition">Technology</a>
+                    <a href="#preorder" class="text-gray-700 hover:text-indigo-600 transition">Pre-order</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-700">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section id="hero" class="hero-gradient text-white pt-24 pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">The Future <br>Unfolds</h1>
+                    <p class="text-xl text-gray-300 mb-8">Introducing Nexora X1 - Where innovation meets elegance in
+                        your palm.</p>
+                    <div class="flex space-x-4">
+                        <a href="#preorder"
+                            class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-full font-medium transition shadow-lg">Pre-order
+                            Now</a>
+                        <a href="#features"
+                            class="border border-white/30 hover:border-white/60 text-white px-8 py-3 rounded-full font-medium transition">Explore</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+                    <div class="phone-3d relative">
+                        <img src="http://static.photos/technology/640x360/42" alt="Nexora X1"
+                            class="rounded-3xl w-full max-w-xs md:max-w-md">
+                        <div class="absolute inset-0 rounded-3xl border-2 border-white/20"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Designed for Tomorrow</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience cutting-edge technology wrapped in premium
+                    craftsmanship.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md transition duration-300" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="cpu" class="text-indigo-600 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Quantum Processor</h3>
+                    <p class="text-gray-600">Our custom 5nm chip delivers 40% faster performance with 30% less power
+                        consumption.</p>
+                </div>
+
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md transition duration-300" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="camera" class="text-indigo-600 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">108MP Quad Camera</h3>
+                    <p class="text-gray-600">Professional-grade photography with AI-powered night mode and 8K video
+                        recording.</p>
+                </div>
+
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md transition duration-300" data-aos="fade-up"
+                    data-aos-delay="300">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="battery" class="text-indigo-600 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">2-Day Battery Life</h3>
+                    <p class="text-gray-600">5000mAh battery with 65W fast charging that gives you a full day in just 15
+                        minutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Visual Masterpiece</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Crafted from premium materials with attention to
+                    every detail.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="relative rounded-2xl overflow-hidden h-96" data-aos="fade-right">
+                    <img src="http://static.photos/technology/1200x630/101" alt="Nexora X1 Front View"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="text-white text-2xl font-bold mb-2">Ceramic Elegance</h3>
+                            <p class="text-white/90">Scratch-resistant ceramic back with aerospace-grade aluminum frame
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="relative rounded-xl overflow-hidden h-44" data-aos="fade-left" data-aos-delay="100">
+                        <img src="http://static.photos/technology/640x360/102" alt="Nexora X1 Display"
+                            class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <i data-feather="maximize" class="text-white w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden h-44" data-aos="fade-left" data-aos-delay="200">
+                        <img src="http://static.photos/technology/640x360/103" alt="Nexora X1 Camera"
+                            class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <i data-feather="camera" class="text-white w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden h-44" data-aos="fade-left" data-aos-delay="300">
+                        <img src="http://static.photos/technology/640x360/104" alt="Nexora X1 Colors"
+                            class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <i data-feather="droplet" class="text-white w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden h-44" data-aos="fade-left" data-aos-delay="400">
+                        <img src="http://static.photos/technology/640x360/105" alt="Nexora X1 Accessories"
+                            class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <i data-feather="watch" class="text-white w-8 h-8"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="tech" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Technical Specifications</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Every detail engineered for excellence</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <div class="bg-gray-50 rounded-2xl p-8">
+                        <h3 class="text-xl font-bold mb-6">Display & Design</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">6.7" AMOLED Pro</h4>
+                                    <p class="text-gray-600 text-sm">120Hz adaptive refresh rate, HDR10+, 1600 nits peak
+                                        brightness</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">Ceramic Glass</h4>
+                                    <p class="text-gray-600 text-sm">Corning Gorilla Glass Victus 2 front and back</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">IP68 Rating</h4>
+                                    <p class="text-gray-600 text-sm">Dust and water resistant (up to 1.5m for 30 mins)
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="bg-gray-50 rounded-2xl p-8">
+                        <h3 class="text-xl font-bold mb-6">Performance & Battery</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">Nexora Quantum 2</h4>
+                                    <p class="text-gray-600 text-sm">5nm octa-core processor with dedicated AI engine
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">12GB RAM + 256GB/512GB</h4>
+                                    <p class="text-gray-600 text-sm">LPDDR5 RAM with UFS 3.1 storage</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">5000mAh Battery</h4>
+                                    <p class="text-gray-600 text-sm">65W wired, 50W wireless, 10W reverse charging</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="preorder" class="py-20 bg-indigo-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 p-12" data-aos="fade-right">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-4">Ready to Experience Nexora?</h2>
+                        <p class="text-gray-600 mb-8">Be among the first to own the smartphone that redefines
+                            innovation. Limited quantities available.</p>
+
+                        <div class="mb-8">
+                            <h3 class="text-xl font-bold mb-4">Choose Your Model</h3>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="border rounded-lg p-4 hover:border-indigo-500 transition cursor-pointer">
+                                    <h4 class="font-medium">Nexora X1</h4>
+                                    <p class="text-gray-600 text-sm mb-2">256GB Storage</p>
+                                    <p class="text-indigo-600 font-bold">$899</p>
+                                </div>
+                                <div
+                                    class="border rounded-lg p-4 hover:border-indigo-500 transition cursor-pointer border-indigo-500 bg-indigo-50">
+                                    <h4 class="font-medium">Nexora X1 Pro</h4>
+                                    <p class="text-gray-600 text-sm mb-2">512GB Storage</p>
+                                    <p class="text-indigo-600 font-bold">$1099</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-8">
+                            <h3 class="text-xl font-bold mb-4">Select Color</h3>
+                            <div class="flex space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-gray-900 border-2 border-indigo-500"></div>
+                                <div class="w-10 h-10 rounded-full bg-indigo-900"></div>
+                                <div class="w-10 h-10 rounded-full bg-white border border-gray-300"></div>
+                                <div class="w-10 h-10 rounded-full bg-rose-900"></div>
+                            </div>
+                        </div>
+
+                        <button
+                            class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-4 rounded-lg font-bold transition shadow-lg">
+                            Reserve Now - $99 Deposit
+                        </button>
+                    </div>
+
+                    <div class="md:w-1/2 bg-indigo-600 flex items-center justify-center p-12" data-aos="fade-left">
+                        <div class="text-white text-center">
+                            <i data-feather="gift" class="w-12 h-12 mb-6 mx-auto"></i>
+                            <h3 class="text-2xl font-bold mb-4">Exclusive Pre-order Benefits</h3>
+                            <ul class="space-y-3 text-left max-w-xs mx-auto">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="w-5 h-5 mr-2 mt-0.5"></i>
+                                    <span>Free Nexora Wireless Earbuds ($149 value)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="w-5 h-5 mr-2 mt-0.5"></i>
+                                    <span>Priority Shipping (Get it 3 days early)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="w-5 h-5 mr-2 mt-0.5"></i>
+                                    <span>1 Year Extended Warranty</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="w-5 h-5 mr-2 mt-0.5"></i>
+                                    <span>Exclusive Access to Nexora Community</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <a href="#" class="flex items-center mb-6">
+                        <i data-feather="zap" class="text-indigo-400 w-6 h-6"></i>
+                        <span class="ml-2 text-xl font-bold">Nexora</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Redefining mobile technology with innovation and elegance.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Products</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Nexora X1</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Nexora X1 Pro</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Accessories</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Software</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Community</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Repair Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">About Nexora</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Newsroom</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Sustainability</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 Nexora Technologies. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Legal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        VANTA.GLOBE({
+            el: "#hero",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x3a86ff,
+            backgroundColor: 0x0
+        });
+
+        feather.replace();
+    </script>
+</body>
+
+</html>
